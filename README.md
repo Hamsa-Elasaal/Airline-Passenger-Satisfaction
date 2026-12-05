@@ -55,8 +55,15 @@ The dataset includes passenger demographics, travel information, service ratings
 - Data Mining
 - Data Visualization
 
+## Project Report
+
+The complete academic report documents the project methodology, analysis, model development, and findings.
+
+[View the Final Academic Project Report](reports/Final_academic_project_report.pdf)
+
 ## Repository Structure
 
+- `reports/` – Final academic project report.
 - `notebooks/` – Jupyter Notebook containing the project analysis.
 - `images/` – Project banner image.
 - `README.md` – Project documentation.
