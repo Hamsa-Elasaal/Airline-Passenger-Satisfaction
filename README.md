@@ -1,6 +1,6 @@
 # Airline Passenger Satisfaction
 
-![Airline Passenger Satisfaction](images/airline-banner.jpg)
+![Airline Passenger Satisfaction](https://raw.githubusercontent.com/Hamsa-Elasaal/Airline-Passenger-Satisfaction/main/images/airline-banner.jpg)
 
 A machine learning project focused on understanding airline passenger satisfaction and predicting customer experience using classification models.
 
