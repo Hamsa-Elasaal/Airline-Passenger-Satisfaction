@@ -1,61 +1,69 @@
 # Airline Passenger Satisfaction
 
-A machine learning project exploring airline passenger satisfaction and comparing classification models to identify the approach with the strongest predictive performance.
+![Airline Passenger Satisfaction](images/airline-banner.jpg)
+
+A machine learning project focused on understanding airline passenger satisfaction and predicting customer experience using classification models.
 
 ## Project Overview
 
-Passenger satisfaction is shaped by several parts of the travel experience, from online services and boarding to the onboard experience. This project uses passenger survey data to explore satisfaction patterns and evaluate machine learning classifiers that predict whether a passenger is satisfied.
+Passenger satisfaction plays an important role in the airline industry's success. Understanding what influences customer experience can help airlines identify service weaknesses and improve customer satisfaction.
 
-**Research question:** Which passenger and service-related factors are associated with satisfaction, and which classification model achieves the best predictive performance?
+This project analyzes passenger survey data and builds classification models to predict whether passengers are satisfied or neutral/dissatisfied.
+
+## Key Results
+
+Six machine learning models were compared using accuracy:
+
+| Model | Accuracy |
+|---|---:|
+| K-Nearest Neighbors | 75.82% |
+| Decision Tree | 94.08% |
+| Logistic Regression | 82.07% |
+| Random Forest | 86.31% |
+| **Bagging** | **96.00%** |
+| Naive Bayes | 86.31% |
+
+**Best-performing model: Bagging**
+
+Bagging achieved 96% accuracy, delivering the strongest overall classification performance among the six evaluated models.
+
+## Evaluation Metric
+
+Accuracy was selected as the primary metric for comparing the models because the target classes were relatively balanced:
+
+- Training data: 56.7% neutral/dissatisfied and 43.3% satisfied.
+- Testing data: 56.1% neutral/dissatisfied and 43.9% satisfied.
+
+This makes accuracy a useful measure of overall classification performance without one class overwhelmingly dominating the results. Precision and recall remain valuable complementary metrics.
 
 ## Dataset
 
-- **Source:** [Airline Passenger Satisfaction — Kaggle](https://www.kaggle.com/datasets/teejmahal20/airline-passenger-satisfaction)
-- **Observations:** 129,880 passenger records
-- **Target variable:** `satisfaction`
-- **Target classes:** `satisfied` and `neutral or dissatisfied`
-- **Data coverage:** Passenger characteristics, travel details, service ratings, and flight-delay information.
+- **Source:** [Airline Passenger Satisfaction – Kaggle](https://www.kaggle.com/datasets/teejmahal20/airline-passenger-satisfaction)
+- **Total records:** 129,880
+- **Training records:** 103,904
+- **Testing records:** 25,976
+- **Target variable:** Satisfaction
 
-The dataset is publicly available on Kaggle. The raw data files are not committed to this repository.
-
-## Approach
-
-The project follows a classification workflow:
-
-1. **Exploratory data analysis** — inspect the dataset and understand passenger and satisfaction patterns.
-2. **Feature engineering and preparation** — prepare the data for classification.
-3. **Model development** — train and compare six classification models.
-4. **Model evaluation** — compare predictive performance and identify the strongest-performing model.
-
-The models include Bagging, Random Forest, and Decision Tree classifiers.
-
-## Key Result
-
-**Bagging achieved 96% accuracy**, the confirmed result reported for this project.
-
-The analysis also highlighted **in-flight Wi-Fi** and **online boarding** among the strongest factors associated with passenger satisfaction.
-
-> Accuracy is reported as the project's observed evaluation result. The README does not claim that this score is independently reproduced from files in the current repository.
+The dataset includes passenger demographics, travel information, service ratings, and flight delays.
 
 ## Tools & Technologies
 
-- **Language:** Python
-- **Data analysis:** pandas
-- **Machine learning:** scikit-learn
-- **Visualization:** Matplotlib, Seaborn
+- Python
+- Pandas
+- Scikit-learn
+- Machine Learning
+- Data Mining
+- Data Visualization
 
-## Repository Contents
+## Repository Structure
 
-- `project-brief.pdf` — visual summary of the project.
-- `README.md` — project overview, dataset source, approach, and main result.
+- `notebooks/` – Jupyter Notebook containing the project analysis.
+- `reports/` – Final academic project report.
+- `images/` – Project banner image.
+- `README.md` – Project documentation.
 
-## Reproducibility
+## Project Team
 
-To access the dataset, download the files from the [Kaggle dataset page](https://www.kaggle.com/datasets/teejmahal20/airline-passenger-satisfaction).
-
-The current repository contains the project brief and this documentation; it does not currently include the analysis notebook or source code. Therefore, the full modelling workflow cannot be rerun from this repository alone.
-
-## Author
-
-**Hamsa Hani Elassal**  
-[GitHub Profile](https://github.com/Hamsa-Elasaal)
+- Hamsa Hani Samir
+- Nouran Tarek Youssef
+- Salma Saeed Fathi
