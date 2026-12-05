@@ -58,7 +58,6 @@ The dataset includes passenger demographics, travel information, service ratings
 ## Repository Structure
 
 - `notebooks/` – Jupyter Notebook containing the project analysis.
-- `reports/` – Final academic project report.
 - `images/` – Project banner image.
 - `README.md` – Project documentation.
 
